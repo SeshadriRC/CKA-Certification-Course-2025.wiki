@@ -4,7 +4,7 @@
 
 
 - **HTTPS/TLS** is used to secure websites.
-- We will create a public key and private key. public key we can expose it
+- pink bank will create a public key and private key using OpenSSL. public key we can expose it
 - Now take the public key and take the domain, we would sign using the CSR
 - The CSR is sent to a **Certificate Authority (CA)** such as Let's Encrypt, Google Trust Services, or e-Mudhra.
 - The CA uses its **private key** to sign and issue the TLS certificate.
