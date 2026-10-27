@@ -3,7 +3,9 @@
 <img width="825" height="327" alt="image" src="https://github.com/user-attachments/assets/1d4a1b00-119e-4757-88dc-65338e84fba8" />
 
 
-- **HTTPS/TLS** is used to secure websites. A website creates a **public key + private key**, then creates a **CSR (Certificate Signing Request)** containing the domain name and public key.
+- **HTTPS/TLS** is used to secure websites.
+- We will create a public key and private key. public key we can expose it
+- Now take the public key and take the domain, we would sign using the CSR
 - The CSR is sent to a **Certificate Authority (CA)** such as Let's Encrypt, Google Trust Services, or e-Mudhra.
 - The CA uses its **private key** to sign and issue the TLS certificate.
 - Browsers trust specific CAs. Therefore, if a CA's private key is compromised, an attacker could potentially create a **fake certificate** for a fraudulent website.
