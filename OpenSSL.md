@@ -19,15 +19,8 @@ In DevOps, we commonly use OpenSSL to generate private keys, create CSRs, inspec
 
 ## 1. What is OpenSSL used for?
 
-| Use case                          | Purpose                              |
-| --------------------------------- | ------------------------------------ |
-| Generate private keys             | Create cryptographic keys            |
-| Generate CSR                      | Request an SSL certificate from a CA |
-| Generate self-signed certificates | Create certificates for testing      |
-| Inspect certificates              | Check expiry, issuer, subject, etc.  |
-| Verify certificates               | Validate certificate chains          |
-| Test SSL/TLS                      | Troubleshoot HTTPS connectivity      |
-| Encrypt/decrypt files             | Protect sensitive data               |
+<img width="1022" height="442" alt="image" src="https://github.com/user-attachments/assets/fd56af41-24c8-4cb9-80cf-2e0c8542f492" />
+
 
 ## 2. Practical OpenSSL commands
 
