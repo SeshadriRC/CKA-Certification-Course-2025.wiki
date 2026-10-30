@@ -74,9 +74,10 @@ openssl s_client -connect google.com:443 -servername google.com
 
 ## 3. Understand the certificate workflow
 
-[[인증서 프로세스 쉽게 이해하기](https://images.openai.com/static-rsc-4/-dbjikottv70xbdOY2UmY0KOp7JHq9g93b7CHm7803jYmRmPygaXcv8Xs5QAAz1UlLh5di5Xq5ydOrjNUvlIxmvulHUCYd7hwNxfDk79s4FxqHlaKb034Rfhzk_S5sWk3N6JoKxpStIcpQvTpNOXiAfnpuq7hfr0AG5EAwWdpUA?purpose=inline)](https://images.openai.com/static-rsc-4/-dbjikottv70xbdOY2UmY0KOp7JHq9g93b7CHm7803jYmRmPygaXcv8Xs5QAAz1UlLh5di5Xq5ydOrjNUvlIxmvulHUCYd7hwNxfDk79s4FxqHlaKb034Rfhzk_S5sWk3N6JoKxpStIcpQvTpNOXiAfnpuq7hfr0AG5EAwWdpUA?purpose=inline)
 
-[[widesec.tistory.com](https://widesec.tistory.com/58?utm_source=chatgpt.com)](https://widesec.tistory.com/58?utm_source=chatgpt.com)
+
+<img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/b81642e9-46c2-4a44-b436-2a424506de0b" />
+
 
 1. Generate a private key.
 2. Generate a CSR using that private key.
